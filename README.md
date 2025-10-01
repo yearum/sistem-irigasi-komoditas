@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌾 Sistem Irigasi & Harga Komoditas
 
-## Getting Started
+A smart farming web application built with Next.js to monitor soil humidity, manage commodity prices, and simulate irrigation control. Includes predictive harvest estimation and crop recommendations based on real-time data.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📸 Preview Aplikasi
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+![Tampilan Aplikasi](./public/images/preview.png)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+> Gambar di atas menunjukkan antarmuka sistem irigasi dan komoditas dengan status pompa dan tips pertanian pintar.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🚀 Fitur Utama
 
-To learn more about Next.js, take a look at the following resources:
+- ✅ Input dan daftar harga komoditas
+- 💧 Simulasi irigasi berdasarkan target kelembaban
+- 🔄 Status pompa otomatis (Aktif / Mati / Siaga)
+- 📅 Estimasi panen berdasarkan kelembaban dan jenis tanaman
+- 🌱 Rekomendasi tanaman berdasarkan kondisi tanah
+- 📊 Tampilan responsif dan interaktif dengan Tailwind CSS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧪 Cara Menjalankan
 
-## Deploy on Vercel
+1. Clone repo ini:
+   ```bash
+   git clone https://github.com/username/nama-repo.git
+   cd nama-repo
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Install dependencies:
+npm install
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Jalankan server:
+
