@@ -6,7 +6,7 @@ A smart farming web application built with Next.js to monitor soil humidity, man
 
 ## 📸 Preview Aplikasi
 
-![Tampilan Aplikasi](./public/images/preview.png)
+![Tampilan Aplikasi](public/image/priview.png)
 
 > Gambar di atas menunjukkan antarmuka sistem irigasi dan komoditas dengan status pompa dan tips pertanian pintar.
 
@@ -34,4 +34,5 @@ Install dependencies:
 npm install
 
 Jalankan server:
+npm run dev
 
